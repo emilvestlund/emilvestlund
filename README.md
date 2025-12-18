@@ -3,20 +3,19 @@
 
 ## Hi!👋 I'm Emil Vestlund
 
-- ✨ I'm a 25 y/o student at Karlstad University, studying **Webdevelopment**.  
-- ⚡ I love learning new things, exploring, developing new skills, and solving problems!
-- 🔎 Currently writing my Bachelor Thesis: _"Dark Manipulation in Bright Design: End User's Perception of Dark Patterns"_
+- ✨ I'm a 25 y/o and a graduate of **Webdevelopment** with a bachelors degree in informatics.  
+- ⚡ I love learning new things, being challenged with problems, developing new skills!
+- 🔎 Right now I work as an Operations Network Engineer and I'm aiming for CCNA certification.
 
 ## 📚 Education
 
-- 🎓 **Webdevelopment**, Karlstad University, Sweden (Expected graduation: June 2025)
+- 🎓 **Webdevelopment**, Karlstad University, Sweden (Graduation: June 2025)
 
 ##  Want to learn
 ### 🌱 Future plan of self-learning 
 
 - TypeScript
-- React
-- Vue
+- Next.js
 
 ## 💻 Technical Skills
 ### 🛠️: Languages, Tools and Frameworks:
