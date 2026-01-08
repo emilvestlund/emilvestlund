@@ -14,8 +14,8 @@
 ##  Want to learn
 ### 🌱 Future plan of self-learning 
 
-- TypeScript
-- Next.js
+- Improve React
+- Improve front end
 
 ## 💻 Technical Skills
 ### 🛠️: Languages, Tools and Frameworks:
