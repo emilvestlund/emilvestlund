@@ -14,8 +14,7 @@
 ##  Want to learn
 ### 🌱 Future plan of self-learning 
 
-- Improve React
-- Improve front end
+- Improve back-end (Node JS) 
 
 ## 💻 Technical Skills
 ### 🛠️: Languages, Tools and Frameworks:
